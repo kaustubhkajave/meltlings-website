@@ -1,5 +1,5 @@
 // Launch switch: when Meltlings can be downloaded, change false to true. Every page then links to the App Store.
-const LIVE = false, APP_ID = '6851232816';
+const LIVE = true, APP_ID = '6851232816';
 
 if (LIVE) {
   for (const soon of document.querySelectorAll('.soon')) {
